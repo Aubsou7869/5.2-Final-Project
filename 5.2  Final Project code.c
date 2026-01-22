@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+/* Read File */
 void readFile() {
     char filename[100];
     char ch;
@@ -24,6 +25,7 @@ void readFile() {
     printf("\n");
 }
 
+/* Write File */
 void writeFile() {
     char filename[100];
     char text[500];
@@ -47,7 +49,7 @@ void writeFile() {
 
     printf("File written successfully.\n");
 }
-
+/* Calculations Menu */
 void calculations() {
     int choice;
     float num1, num2;
@@ -64,6 +66,7 @@ void calculations() {
     printf("Enter second number: ");
     scanf("%f", &num2);
 
+    /* Equations */
     switch (choice) {
         case 1:
             printf("Result: %.2f\n", num1 + num2);
@@ -79,6 +82,7 @@ void calculations() {
     }
 }
 
+/* Main Menu */
 int main() {
     int choice;
 
@@ -91,6 +95,7 @@ int main() {
         printf("Enter your choice: ");
         scanf("%d", &choice);
 
+        /* Main Menu choices */
         switch (choice) {
             case 1:
                 readFile();
@@ -111,3 +116,4 @@ int main() {
 
     return 0;
 }
+
